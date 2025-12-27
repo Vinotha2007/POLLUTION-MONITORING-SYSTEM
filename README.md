@@ -1,30 +1,24 @@
-# Pollution monitoring system
-
-*Automatically synced with your [v0.app](https://v0.app) deployments*
-
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/vinotharamu2007-8492s-projects/v0-pollution-monitoring-system)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/pKVbSGgGAld)
+# Pollution Monitoring System 🌱
 
 ## Overview
+The Pollution Monitoring System is a web-based application designed to visualize and monitor environmental pollution data in real time. The system aims to improve public awareness and support data-driven decision-making for environmental protection.
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+## Features
+- Interactive pollution data dashboard
+- Real-time / simulated air quality data visualization
+- User-friendly interface
+- Scalable architecture for future sensor and API integration
 
-## Deployment
+## Tech Stack
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase (for authentication and data storage)
+- Vercel (deployment)
 
-Your project is live at:
-
-**[https://vercel.com/vinotharamu2007-8492s-projects/v0-pollution-monitoring-system](https://vercel.com/vinotharamu2007-8492s-projects/v0-pollution-monitoring-system)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/pKVbSGgGAld](https://v0.app/chat/pKVbSGgGAld)**
-
-## How It Works
-
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## Installation
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
